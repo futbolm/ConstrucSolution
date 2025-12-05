@@ -1,0 +1,288 @@
+footer{
+  padding: 60px 0px;
+  background-color: var(--AzulFuerte);
+}
+
+.flex-container-footer{
+  display: flex;
+  justify-content: space-between;
+
+  gap: 30px;
+}
+
+.footer{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: var(--ColorWhite);
+  width: 250px;
+}
+
+.container-img-footer img{
+  border-radius: 5px;
+}
+
+.flex-container-iconos{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+.flex-icono{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.flex-icono a {
+  color: var(--ColorWhite);
+ 
+}
+.flex-icono a i{
+ padding-right: 10px;
+}
+
+.flex-redes{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flex-redes .redes{
+  background-color: var(--ColorWhite);
+  padding: 5px 7px;
+  border-radius: 5px;
+  transition: all ease .3s;
+}
+
+.flex-redes .redes:hover {
+  background-color: var(--AzulClaro);
+}
+
+.flex-redes .redes a {
+  color: var(--AzulClaro);
+}
+
+.flex-redes .redes i {
+  font-size: 15px;
+}
+
+
+.flex-redes .redes:hover a,
+.flex-redes .redes:hover i {
+  color: var(--ColorWhite);
+}
+
+
+.footer a{
+  color: var(--ColorWhite);
+  font-size: 12px;
+  font-family: var(--font-poppins);
+  transition: all ease .3s;
+}
+
+.footer a:hover{
+  color: var(--AzulClaro);
+  font-size: 12px;
+  font-family: var(--font-poppins);
+}
+
+
+.footer .flecha i{
+  color: var(--AzulClaro);
+  font-size: 10px;
+  padding-right:5px ;
+}
+
+.footer h3{
+  font-family: var(--font-poppins);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.Flexcopyright{
+  text-align: center;
+  padding: 12px 0px;
+  background-color: var(--AzulClaro);
+    color: var(--ColorWhite);
+    font-family: var(--font-poppins);
+    font-size: 12px;
+    position: relative;
+}
+.Flexcopyright a{
+  color: var(--ColorWhite);
+}
+
+.Flexcopyright a:hover{
+  color: var(--AzulFuerte);
+}
+
+
+
+/**/
+.btn-scrolltop {
+    position: fixed;
+    bottom: 25px;
+    left:20px;
+    padding: 12px 15px;
+    background-color: var(--AzulFuerte);
+    color: var(--secundario);
+    border:none;
+    border: 2px solid var(--ColorWhite);
+    box-shadow: rgba(101, 107, 114, 0.2) 0px 8px 24px;
+    cursor: pointer;
+    transform: translateY(100px);
+    border-radius:5px;
+    transition: 0.3s;
+    z-index:11;
+  }
+
+  .btn-scrolltop-active {
+    transform: translateY(0);
+  }
+
+  .btn-scrolltop:hover{
+    background-color: var(--AzulClaro);
+    color:var(--ColorWhite);
+  }
+
+
+  /*.WhatsApp{
+    
+    position: fixed;     
+    bottom: 25px;        
+    right: 20px;         
+    background-color: rgb(8, 117, 28);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    z-index: 15;         
+    cursor: pointer;
+}
+*/
+/* --- Fondo invisible pero clickeable del modal --- */
+.modal-ws{
+    position: fixed;
+    bottom: 80px;      /* Se coloca arriba del ícono WhatsApp */
+    right: 20px;       /*  Alineado al botón */
+    width: auto;
+    height: auto;
+    display: none;     /* Oculto por defecto */
+    z-index: 200;
+     width: 320px; /* p*/
+}
+
+/* --- Caja del modal --- */
+.modal-ws-content{
+    width: 320px;
+    background: var(--AzulClaro);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    animation: subirWs .35s ease;
+}
+
+/* Animación de entrada */
+@keyframes subirWs{
+    from { transform: translateY(20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+}
+
+/* Header del modal */
+.ws-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.ws-header h3{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+.close-ws{
+    font-size: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Texto de saludo */
+.ws-text{
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Items de servicios */
+.ws-item{
+    border: 1px solid #e6e6e6;
+    padding: 15px 0px;
+    border-radius: 15px 0px;
+    margin-bottom: 12px;
+}
+.ws-item h4{
+    font-size: 15px;
+    margin: 0 0 3px 0;
+}
+.ws-item p{
+    font-size: 13px;
+    margin: 0 0 10px 0;
+}
+
+/* Botones */
+.ws-chat{
+    background: #25D366;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 5px;
+}
+.ws-cotizar{
+    background: #0a68ff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* --- Botón WhatsApp flotante --- */
+.WhatsApp{
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    background-color: #25D366;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    z-index: 110;
+    transition: all ease .3s;
+}
+
+
+.WhatsApp:hover{
+  background-color: green;
+}
+  
+
+@media (max-width:830px ) {
+ .flex-container-footer{
+  flex-direction: column;
+  gap: 30px;
+  padding-left: 10px;
+
+ }
+}
+

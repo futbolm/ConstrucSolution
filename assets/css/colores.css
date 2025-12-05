@@ -1,0 +1,34 @@
+:root{
+    --ColorWhite:white; 
+    --AzulFuerte:#183753;
+    --AzulClaro:#1B75BC; 
+    --ColorBlack:black; 
+    --gray:#95a5a6;
+    --Color-text:#3F3F3F; 
+    --Color-parrafo:#1E1E1E; 
+    --bg-white-Suave:#FAFAFA;
+    --AzulClaro-Hover:#155A8D;
+    --text:#403F3F;
+    --bg-destacado: #F5FAFF;
+    --border-testimonio:#E2E2E2;
+   /* --overlay:rgba(0,0,0,0.501);
+    --colorParrafo:#404653;
+    --bordeClaro:#F6F6F6;
+    --bgColor-claro:#FCFCFC; 
+    --BordeFooter:#F3F3F3;
+    --ColorEmpresa:#58D8E3; 
+    --BordeBuscador:#e3e3e3; 
+    --ColorCotizar:#27CB16; 
+    --ColorCotizar_hover:#1fa612;
+    --parrafo:#1E1E1E; 
+    --grisOscuro:#403F3F; 
+    --grisTabaco:#353334;
+    --grisTabacoHover:#4A4748;
+    --red:#F30F0F; 
+    --redHover:#C50D0D; 
+    --BordeInput:#DFDDDD; 
+    --fuerteAzul:#023766;*/
+  --font-orbitron: 'Orbitron', sans-serif;
+  --font-poppins:  'Poppins',  system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  --font-roboto:   'Roboto',   system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+}
